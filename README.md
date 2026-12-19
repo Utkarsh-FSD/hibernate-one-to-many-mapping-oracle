@@ -20,3 +20,8 @@ A Java and Hibernate ORM project demonstrating bidirectional **`@OneToMany` / `@
 - **Build Tool:** Maven
 - **Utilities:** Project Lombok
 - **IDE:** Eclipse IDE
+
+## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/hibernate-one-to-many-mapping-oracle.git](https://github.com/Utkarsh-FSD/hibernate-one-to-many-mapping-oracle.git)
